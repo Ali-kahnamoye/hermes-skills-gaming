@@ -1,0 +1,64 @@
+{
+  "generated": "2026-12-20",
+  "repo": "Ali-kahnamoye/hermes-skills-gaming",
+  "skill_count": 2,
+  "total_files": 15,
+  "total_bytes": 162583,
+  "categories": {
+    "gaming": 2
+  },
+  "skills": [
+    {
+      "name": "lol-companion-tools",
+      "description": "Use when building a LoL companion, stat or overlay app.",
+      "category": "gaming",
+      "path": "skills/gaming/lol-companion-tools",
+      "skill_md": "skills/gaming/lol-companion-tools/SKILL.md",
+      "version": "1.0.0",
+      "author": "Hermes Agent",
+      "license": "MIT",
+      "tags": [
+        "league-of-legends",
+        "live-client-data-api",
+        "riot-policy",
+        "companion-app",
+        "overlay",
+        "desktop"
+      ],
+      "files": 4,
+      "bytes": 15851,
+      "dirs": [
+        "references"
+      ]
+    },
+    {
+      "name": "lol-knowledge",
+      "description": "Use when watching or editing League of Legends footage.",
+      "category": "gaming",
+      "path": "skills/gaming/lol-knowledge",
+      "skill_md": "skills/gaming/lol-knowledge/SKILL.md",
+      "version": "1.0.0",
+      "author": "Hermes Agent",
+      "license": "MIT",
+      "tags": [
+        "league-of-legends",
+        "lol",
+        "esports",
+        "video-analysis",
+        "editing",
+        "glossary",
+        "champions",
+        "items",
+        "runes",
+        "objectives"
+      ],
+      "files": 11,
+      "bytes": 146732,
+      "dirs": [
+        "data",
+        "references",
+        "scripts"
+      ]
+    }
+  ]
+}
